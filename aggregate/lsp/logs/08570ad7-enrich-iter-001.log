@@ -1,0 +1,14 @@
+[2026-04-13T19:02:14Z] === ENRICH ITERATION 1 START | repo=onehealth/grunt-open sha=08570ad7 ===
+[2026-04-13T19:02:14Z] [iter=1] PHASE START: enrich repo=onehealth/grunt-open sha=08570ad7 runlog=/home/runner/work/forx/forx/storage/aggregate/lsp/logs/08570ad7-enrich-iter-001.log output=/home/runner/work/forx/forx/storage/aggregate/lsp/08570ad796165dcdf4f92485b7b6bf37a2b0a8df.nq.gz
+[2026-04-13T19:02:16Z] [iter=1] Step 1: Loading AST into disk-backed store mem_mb=77 MB
+[2026-04-13T19:02:16Z] [iter=1] AST store loaded triples=2774 load_secs=0 mem_mb=88 MB
+[2026-04-13T19:02:16Z] [iter=1] Step 2: Finding LSP targets mem_mb=88 MB
+[2026-04-13T19:02:16Z] [iter=1] LSP targets found call_sites=23 imports=0 extends=0 implements=0 secs=0
+[2026-04-13T19:02:16Z] [iter=1] Step 2.7: Building position index (one-shot, shared across resolvers) mem_mb=89 MB
+[2026-04-13T19:02:16Z] [iter=1] Position index built positions=201 nodes_with_types=225 secs=0 mem_mb=89 MB
+[2026-04-13T19:02:16Z] [iter=1] Step 3: Starting LSP resolution mem_mb=89 MB already_completed_types=[] already_completed_files=0
+[2026-04-13T19:02:16Z] [iter=1] Resolving target type target_type=call_site count=23
+[2026-04-13T19:02:18Z] [iter=1] Target type resolved target_type=call_site resolved=5 errors=13 secs=2 mem_mb=89 MB
+[2026-04-13T19:02:20Z] [iter=1] Step 5: Writing final enrichment file triples=285
+[2026-04-13T19:02:20Z] [iter=1] Enrichment file written path=/home/runner/work/forx/forx/storage/aggregate/lsp/08570ad796165dcdf4f92485b7b6bf37a2b0a8df.nq.gz size_kb=3
+[2026-04-13T19:02:20Z] [iter=1] PHASE END: enrich elapsed_s=5 elapsed_min=0.1 total_triples=285
